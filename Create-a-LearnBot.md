@@ -75,13 +75,6 @@ All files are on this repository in branch __desings__ in folder __desingsForEdi
 
 ### Assemble
 
-You should see the next video to see the steps.
+You should see the next video to see the steps: [https://youtu.be/7V-L7mgseAI](https://youtu.be/7V-L7mgseAI)
 
 [![Assembly EBO for Learnblock](https://img.youtube.com/vi/7V-L7mgseAI/maxresdefault.jpg)](https://youtu.be/7V-L7mgseAI)
-
-__Sorry for the inconvenience, this video isn't available yet.__
-
-
-### Connections
-
-The displ
