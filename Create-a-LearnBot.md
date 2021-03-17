@@ -27,9 +27,10 @@ You should buy the items of the next list:
 | 2x20 pin female                | 1     | TME          | https://www.tme.eu/es/details/zl262-40dg/regletas-y-enchufes-de-taco/connfly/ds1023-2_20s21/                    |
 | 2x20 pin male                  | 2     | TME          | https://www.tme.eu/es/details/zl202-40g/regletas-y-enchufes-de-taco/connfly/ds1021-2_20sf11/                    |
 | WIFI                           | 1     | TME          | https://www.tme.eu/es/details/dn-7042-1/adaptadores-de-ordenadores/digitus/                                     |
-| SD                             | 1     | AMAZON       | https://www.amazon.es/dp/B06XFSZGCC/ref=psdc_934132031_t1_B073JWXGNT                                            |
+| DC connector female            | 1     | TME          | https://www.tme.eu/es/details/1610-05/conectores-cc/lumberg/1610-05/                                            |
 | Charger                        | 1     | RS           | https://es.rs-online.com/web/p/cargadores-para-paquetes-de-baterias/1735588/                                    |
 | Raspberry PI 3 B+              | 1     | RS           | https://es.rs-online.com/web/p/kits-de-desarrollo-de-procesador-y-microcontrolador/1373331                      |
+| SD                             | 1     | AMAZON       | https://www.amazon.es/dp/B06XFSZGCC/ref=psdc_934132031_t1_B073JWXGNT                                            |
 | Camera                         | 1     | adafruit     | https://www.adafruit.com/product/1937                                                                           |
 | 16 PWM                         | 1     | adafruit     | https://www.adafruit.com/product/815                                                                            |
 | Screen                         | 1     | adafruit     | https://www.adafruit.com/product/2441                                                                           |
@@ -77,8 +78,6 @@ All files are on this repository in branch __desings__ in folder __desingsForEdi
 You should see the next video to see the steps.
 
 [![Assembly EBO for Learnblock](https://img.youtube.com/vi/7V-L7mgseAI/maxresdefault.jpg)](https://youtu.be/7V-L7mgseAI)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7V-L7mgseAI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 __Sorry for the inconvenience, this video isn't available yet.__
 
