@@ -45,7 +45,7 @@ You should buy the items of the next list:
 #### Shield
 | Name of component              | Units | Seller       | Link                                                                                                            |
 |--------------------------------|-------|--------------|-----------------------------------------------------------------------------------------------------------------|
-| EBO Shield                     | 1     | Eurocircuits | https://www.eurocircuits.com/                                                                                   |
+| [EBO Shield](https://github.com/robocomp/LearnBlock/tree/desings/PCBshield)                     | 1     | Eurocircuits | https://www.eurocircuits.com/                                                                                   |
 
 
 #### Tornillos
